@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="926" height="596" viewBox="0 0 926 596" xml:space="preserve" role="img" aria-label="Rakin Ahmed - terminal profile card">
+<style>
+  text { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", "DejaVu Sans Mono", monospace; white-space: pre; }
+  .p { font-size: 8.6px; fill: #58d8c8; font-weight: 600; }
+  .i { font-size: 13.4px; fill: #c9d1d9; }
+  .k { fill: #f0883e; } .d { fill: #6e7681; } .a { fill: #3fb950; font-weight: 700; } .c { fill: #58d8c8; }
+  .cursor { animation: blink 1.1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+</style>
+<rect x="0.5" y="0.5" width="925" height="595" rx="12" fill="#0d1117" stroke="#30363d"/>
+<path d="M0.5 34 H925.5" stroke="#30363d"/>
+<circle cx="20" cy="17.0" r="5.5" fill="#ff5f56"/>
+<circle cx="38" cy="17.0" r="5.5" fill="#ffbd2e"/>
+<circle cx="56" cy="17.0" r="5.5" fill="#27c93f"/>
+<text x="463.0" y="21.5" text-anchor="middle" class="i d" style="font-size:12px">rakin@forest-watch: ~ — neofetch</text>
+<text class="p" xml:space="preserve">
+<tspan x="22" y="112.8">                                   .`,-=~+=~-`.</tspan>
+<tspan x="22" y="123.4">                                ,=+#e#o#@@##eex*=:`</tspan>
+<tspan x="22" y="134.0">                              &#x27;;c#@@@@@@@@@#cc+=++=;&#x27;</tspan>
+<tspan x="22" y="144.6">                      ,:~`&#x27;+++x%@@@@@@@@@@@@@o#exox==c</tspan>
+<tspan x="22" y="155.2">                  .-e%xc~;+xoe@@@@@@@@@@@@@@@@@@@@@#%x#&#x27;</tspan>
+<tspan x="22" y="165.8">                 `#xcox~*=%@@@@@@@@@@@@@@@@@@@@@@@@@@@ee~</tspan>
+<tspan x="22" y="176.4">                &#x27;xco*#oo#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@e`</tspan>
+<tspan x="22" y="187.0">                *+@o@e@@@@@e+*cee%%#%@@@@@@@@@@@@@@@@@@@oo.</tspan>
+<tspan x="22" y="197.6">                =@@@@@o@e-`&#x27;`,c#@@@@@@@@@@@@@@@@@@@@@@@@@o+</tspan>
+<tspan x="22" y="208.2">               &#x27;@@@@e@@~..&#x27;+=eo+xc*#@@#:;x@@@@@@@@@@@@@@@e@x&#x27;</tspan>
+<tspan x="22" y="218.8">               ;e=+%o@~  .&#x27;,cc=x%e%@@@#;*;`o@@@@@@@@@@@@@@x#o.</tspan>
+<tspan x="22" y="229.4">              -+-+,-#-      .`*e@@@@@@@#=e=&#x27;;%@@@@@@@@@@@@@@e.</tspan>
+<tspan x="22" y="240.0">             .x+-e&#x27;&#x27;,   .......&#x27;o@@@@%e+;-&#x27;&#x27;. ;e@@@@@@@@@@@ex</tspan>
+<tspan x="22" y="250.6">             `-o~+`    .........`::`&#x27;,...`=``.`:,c@@@@@@@%+:</tspan>
+<tspan x="22" y="261.2">              ,,``    ..`&#x27;......`;x+-`...&#x27;`@-;:=;.-@@@@@@;</tspan>
+<tspan x="22" y="271.8">              `;+`   .```...&#x27;.``;*=x%%*-*o=#@`-`:&#x27;.`e@e#,</tspan>
+<tspan x="22" y="282.4">                    :`&#x27;`....-cx~::.. &#x27;,-=x@=@e&#x27;,;;&#x27;&#x27;`~c&#x27;</tspan>
+<tspan x="22" y="293.0">                  &#x27;:~;`&#x27;.....-ceecxc~~*=&#x27;.,*eo:,`</tspan>
+<tspan x="22" y="303.6">                  ,+-,&#x27;.&#x27;.,=**o#ocxxoxec+~,.       .</tspan>
+<tspan x="22" y="314.2">                 .;;~,;;&#x27;:=oe%#@@@@@=`&#x27;~cxx=&#x27;.. &#x27;``.</tspan>
+<tspan x="22" y="324.8">                 &#x27;;::--=;;=##%#@@@@@,~=*oe=`:;:::&#x27;`..</tspan>
+<tspan x="22" y="335.4"> &#x27;.`&#x27;```::=;-;:&#x27;..,;=++c*==;:::-x@@@-#xe#@#&#x27;&#x27;,--;;:`.. .</tspan>
+<tspan x="22" y="346.0">=*~;;::,,-c%@@%ex=;,`-*%@%%eee@@@@@@#oco@c@e&#x27;---,&#x27;......</tspan>
+<tspan x="22" y="356.6">coex++*+~;`:*#@@@@@o+-;,-o@@@@@@@@@@@+#e@c@@, .,`,&#x27;.......</tspan>
+<tspan x="22" y="367.2">;~+*xeeoc*-:&#x27;:*@@@@@@e**-~;*@@@@@@@@@eeo%oo@@=..;,:;-`......</tspan>
+<tspan x="22" y="377.8">.&#x27;&#x27;`:~*c%**-,`:*@@@@@@@%oeooc*#@@@@@@@o@@@@x@@% .:-++==;``....</tspan>
+<tspan x="22" y="388.4">;`&#x27;..&#x27;`,:;~~=~:++o%@@@@@@@%@@@@e%%e##x=&#x27;c@@ex%c   ,*c#%#o+;,&#x27;...</tspan>
+<tspan x="22" y="399.0">#e*=-;:``&#x27;;=x*=;%xc+co%@@@@@@@@@@@@@@%o=`:~.       `oe%@@@o+-:&#x27;&#x27;....</tspan>
+<tspan x="22" y="409.6">@@@@@%#oeccxc#ec**@@@@@@@@@@@@@@@@@@@@@%%#=`;~;`     ~oo@%@ec-,::`....</tspan>
+<tspan x="22" y="420.2">=xo@@@@@@@@@%%%#@@cce@@@@@e*~;:,,;+e:xc*#c@e=e@@@c`   :oooe%ocx+=:`...</tspan>
+<tspan x="22" y="430.8">#===+*#@@@@@@@@@%@@@@x+=:.   ....:--c-*%*ec@@ee@@@@*-&#x27; .=e@@@@@@o=;``&#x27;`&#x27;..</tspan>
+<tspan x="22" y="441.4">@@@x++*++o#@@@@@@@@@x&#x27;   ..........:~o-c@@c@@#o@@@@@#o~`.. ,x#@@o*;`,&#x27;,;;&#x27;..</tspan>
+<tspan x="22" y="452.0">@@@@@%x**oe+~c%@@@@-  ...&#x27;.&#x27;`.&#x27;`,`&#x27;`.=xo@##@@@o@@@@@@@#x-::. `oe=-,&#x27;`&#x27;```&#x27;.&#x27;.</tspan>
+<tspan x="22" y="462.6">@@@@@@@@@e~x#@+~ce, ..&#x27;&#x27;`&#x27;&#x27;&#x27;&#x27;&#x27;,;:;-c:`@@@*@@@@%@@@@@@@@#x+e~`&#x27; x+::``&#x27;........</tspan>
+<tspan x="22" y="473.2">@@@@@@@@@@@@x=o@+..&#x27;&#x27;..&#x27;&#x27;&#x27;,&#x27;,;::-=cx@*@@#%@@@#@@@@@@@@@@oc#*@x-&#x27;e+:&#x27;&#x27;&#x27;.........</tspan>
+<tspan x="22" y="483.8">@@@@@@@@@@@@@@#, .&#x27;.&#x27;``,:,:,``:,;=*+@@@@%@@@%@@@@@@@@@@@#@@+-=++;e~,&#x27;&#x27;..........</tspan>
+<tspan x="22" y="494.4">@@@@@@@@@@@@@c..&#x27;&#x27;.&#x27;,&#x27;:`:,:``;~::-*~@@@@@@@@@@@@@@@@@@@@@@%%%x*~~*x-;&#x27;&#x27;.........</tspan>
+<tspan x="22" y="505.0">@@@@@@@@@@@@, .`:`:::`;;-::-~::;:=*-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@e~:`&#x27;........</tspan>
+<tspan x="22" y="515.6">@@@@@@@@@@x..&#x27;,`:&#x27;::`::;;-;~++~~-;+*@@@@@@@@@@@@@@@@@@@@@@@@@@@##x*@x~,:&#x27;.......</tspan>
+<tspan x="22" y="526.2">@@@@@@@@@+.``,,,:;::;;-~;-~;~=***==@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%x=,,&#x27;......</tspan>
+<tspan x="22" y="536.8">@@@@@@@@*&#x27;&#x27;`,-,:;:;----~=--~=*xxoo@@@@@@@@@@@@@@@@@@@@@@@@@@%@@@@@@@@@+;:`&#x27;&#x27;..&#x27;.</tspan>
+<tspan x="22" y="547.4">@@@@@@@#.&#x27;,:`,::-~~;;=-+++=cxeec#@@@@@@@@@@@@@@@@@%x@@@@@@@@#o@@@@@@@@#e~-,`&#x27;...</tspan>
+<tspan x="22" y="558.0">@@@@@@@``,:;:-;~+~-=+~=+*ooxo%o@@@@@@@@@@@@%@@@@@@%+@@@@@@@@@e#@@@@@@@@@%c=:,`&#x27;.</tspan>
+</text>
+<text x="469.6" y="71.3" class="i"><tspan class="a">rakin</tspan><tspan class="d">@</tspan><tspan class="a">forest-watch</tspan></text>
+<text x="469.6" y="91.7" class="i d">──────────────────────────────────────────────</text>
+<text x="469.6" y="112.1" class="i"><tspan class="k">Role</tspan><tspan class="d">............. </tspan><tspan>Final-year BSc Computer Science (AI)</tspan></text>
+<text x="469.6" y="132.5" class="i"><tspan class="k">University</tspan><tspan class="d">....... </tspan><tspan>Taylor&#x27;s University, Malaysia</tspan></text>
+<text x="469.6" y="152.9" class="i"><tspan class="k">Location</tspan><tspan class="d">......... </tspan><tspan>Subang Jaya, Selangor</tspan></text>
+<text x="469.6" y="173.3" class="i"><tspan class="k">Focus</tspan><tspan class="d">............ </tspan><tspan>Computer Vision · Remote Sensing · NLP</tspan></text>
+<text x="469.6" y="193.7" class="i"><tspan class="k">Code</tspan><tspan class="d">............. </tspan><tspan>Python · JavaScript · HTML/CSS</tspan></text>
+<text x="469.6" y="214.1" class="i"><tspan class="k">AI / ML</tspan><tspan class="d">.......... </tspan><tspan>PyTorch · U-Net · MobileNetV2 · RAG</tspan></text>
+<text x="469.6" y="234.5" class="i"><tspan class="k">Geo</tspan><tspan class="d">.............. </tspan><tspan>Earth Engine · Sentinel-2 · Rasterio</tspan></text>
+<text x="469.6" y="254.9" class="i"><tspan class="k">Deploy</tspan><tspan class="d">........... </tspan><tspan>FastAPI · Docker · Render · Git</tspan></text>
+<text x="469.6" y="295.7" class="i"><tspan class="d">─ </tspan><tspan class="c">Projects</tspan><tspan class="d"> ─────────────────────────────────</tspan></text>
+<text x="469.6" y="316.1" class="i"><tspan class="k">Forest Watch</tspan><tspan class="d">..... </tspan><tspan>live deforestation AI + CO₂</tspan></text>
+<text x="469.6" y="336.5" class="i"><tspan class="k">FoodFr</tspan><tspan class="d">........... </tspan><tspan>20 Malaysian dishes · 95% acc</tspan></text>
+<text x="469.6" y="356.9" class="i"><tspan class="k">Study Assistant</tspan><tspan class="d">.. </tspan><tspan>RAG PDF chatbot (LLaMA)</tspan></text>
+<text x="469.6" y="377.3" class="i"><tspan class="k">Final Year</tspan><tspan class="d">....... </tspan><tspan>deep RL for medical segmentation</tspan></text>
+<text x="469.6" y="418.1" class="i"><tspan class="d">─ </tspan><tspan class="c">Highlights</tspan><tspan class="d"> ───────────────────────────────</tspan></text>
+<text x="469.6" y="438.5" class="i"><tspan class="k">CTF</tspan><tspan class="d">.............. </tspan><tspan>10th · Curtin Malaysia CTF v4.0</tspan></text>
+<text x="469.6" y="458.9" class="i"><tspan class="k">Leadership</tspan><tspan class="d">....... </tspan><tspan>President, Bangladeshi Student Soc.</tspan></text>
+<text x="469.6" y="499.7" class="i"><tspan class="d">─ </tspan><tspan class="c">Contact</tspan><tspan class="d"> ──────────────────────────────────</tspan></text>
+<text x="469.6" y="520.1" class="i"><tspan class="k">Email</tspan><tspan class="d">............ </tspan><tspan>rakinahmed602@gmail.com</tspan></text>
+<text x="469.6" y="540.5" class="i"><tspan class="k">LinkedIn</tspan><tspan class="d">......... </tspan><tspan>in/arsalan-rakin-ahmed</tspan></text>
+<text x="469.6" y="560.9" class="i"><tspan class="k">GitHub</tspan><tspan class="d">........... </tspan><tspan>rakinahmed602-creator</tspan></text>
+<text x="469.6" y="581.3" class="i"><tspan class="a">❯</tspan><tspan class="cursor c"> █</tspan></text>
+</svg>
