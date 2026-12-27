@@ -54,7 +54,7 @@
 
 ### 📫 Contact
 
-[![Email](https://img.shields.io/badge/Email-rakinahmed602%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:rakinahmed602@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-arsalan--rakin--ahmed-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arsalan-rakin-ahmed/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:rakinahmed602@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arsalan-rakin-ahmed/)
 
 <sub>The portrait in the card is my photo turned into text art with a small Python script (XDoG line drawing → characters).</sub>
