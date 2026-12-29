@@ -19,13 +19,15 @@
 - **Honest testing:** 3 random seeds per model; showed that simple radar fusion hurts on new terrain (domain shift)
 - **Deployed:** FastAPI + Docker on Render, Google Earth Engine through a service account
 
-[**Live API**](https://forest-watch-api.onrender.com) · [**Server code**](https://github.com/rakinahmed602-creator/forest-watch-api)
+### 👉 [Try the live map](https://rakinahmed602-creator.github.io/forest-watch/)
+
+[**Project repo**](https://github.com/rakinahmed602-creator/forest-watch) · [**Server code**](https://github.com/rakinahmed602-creator/forest-watch-api) · [**Live API**](https://forest-watch-api.onrender.com)
 
 ### 🧪 Projects
 
 | Project | What it does | Built with |
 |---|---|---|
-| [**Forest Watch API**](https://github.com/rakinahmed602-creator/forest-watch-api) | Live forest-loss detection + CO₂ estimates for any area | PyTorch · Earth Engine · FastAPI · Docker |
+| [**Forest Watch**](https://github.com/rakinahmed602-creator/forest-watch) | Draw any area on a map; AI finds forest loss + CO₂ ([live](https://rakinahmed602-creator.github.io/forest-watch/)) | PyTorch · Earth Engine · FastAPI · Docker |
 | [**FoodFr**](https://github.com/rakinahmed602-creator/FoodFr) | Recognises 20 Malaysian dishes, 95% validation accuracy, live demo | PyTorch · MobileNetV2 |
 | [**Malaysian Study Assistant**](https://github.com/rakinahmed602-creator/Malaysian-study-Assistant) | Chat with your PDFs using retrieval-augmented generation | LangChain · LLaMA · RAG |
 | [**Malaysian Sentiment Analyzer**](https://github.com/rakinahmed602-creator/Malaysian-sentiment-analyzer) | Sentiment dashboard from real Google Play reviews of Grab, Shopee and AirAsia | Python · VADER · pandas |
